@@ -29,7 +29,7 @@ data class ScanResult(
 /**
  * 比亚迪 DiLink 车机 U 盘 / 本地无损音乐扫描器
  * 同时支持：
- * 1. 自动扫描车机挂载的 U 盘目录（/storage/*, /mnt/media_rw/* 等）与 MediaStore
+ * 1. 自动扫描车机挂载的 U 盘目录（/storage、/mnt/media_rw 等）与 MediaStore
  * 2. 通过系统 SAF 文件夹授权递归扫描 U 盘目录（兼容 Android 12/13 严格分区存储）
  */
 object UsbMusicScanner {
